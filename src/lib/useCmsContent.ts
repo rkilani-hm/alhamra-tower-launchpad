@@ -237,6 +237,28 @@ const PAGE_STAT_TARGET: Record<string, string> = {
   towerRising: "lamella.facts",
 };
 
+/* Stale-while-revalidate for page content: cache the last merged CMS result per
+   page+lang so a revisit paints real content immediately instead of flashing the
+   static fallback (which can be badly out of date vs. published content). Keyed by
+   a fingerprint of the static base, so a code deploy that changes the base
+   invalidates stale cache. Mirrors the image-slot cache further below. */
+const _PAGE_LS_PREFIX = "ah_pagecontent_v1:";
+function _hashStr(s: string): string {
+  let h = 0;
+  for (let i = 0; i < s.length; i++) h = (Math.imul(h, 31) + s.charCodeAt(i)) | 0;
+  return (h >>> 0).toString(36);
+}
+function _readPageLS(key: string): { fp: string; data: any } | null {
+  try {
+    const s = typeof localStorage !== "undefined" ? localStorage.getItem(key) : null;
+    const o = s ? JSON.parse(s) : null;
+    return o && typeof o === "object" && "data" in o ? o : null;
+  } catch { return null; }
+}
+function _writePageLS(key: string, val: { fp: string; data: any }) {
+  try { localStorage.setItem(key, JSON.stringify(val)); } catch { /* quota / unavailable */ }
+}
+
 export function usePageContent<T extends AnyObj = AnyObj>(pageKey: string, base: T, lang: Lang): T {
   // Some page components assemble their fallback object inline. Depending on
   // that object by reference restarts this effect after every setMerged call,
@@ -244,7 +266,15 @@ export function usePageContent<T extends AnyObj = AnyObj>(pageKey: string, base:
   // Use a content fingerprint so equivalent fallback objects remain stable.
   const baseFingerprint = JSON.stringify(base ?? {});
   const stableBase = useMemo<T>(() => JSON.parse(baseFingerprint) as T, [baseFingerprint]);
-  const [merged, setMerged] = useState<T>(stableBase);
+  const cacheKey = `${_PAGE_LS_PREFIX}${pageKey}:${lang}`;
+  const baseFp = _hashStr(baseFingerprint);
+  // SWR seed: paint the last-known merged CMS result for this page+lang right
+  // away so a revisit shows real content with no flash; fall back to the static
+  // base when there is no valid cache for the current base version.
+  const [merged, setMerged] = useState<T>(() => {
+    const c = _readPageLS(cacheKey);
+    return c && c.fp === baseFp ? (c.data as T) : stableBase;
+  });
   const { variant } = useI18n();
 
   useEffect(() => {
@@ -253,6 +283,10 @@ export function usePageContent<T extends AnyObj = AnyObj>(pageKey: string, base:
     // flashes the static fallback before the overlay re-applies (the "old text
     // reappears" glitch). Keep the current merged value until the freshly built
     // overlay is applied at the end of this effect.
+    // If we have cached CMS content for the new page+lang, show it immediately
+    // (covers language switches); otherwise keep the current merged value.
+    const cached = _readPageLS(cacheKey);
+    if (cached && cached.fp === baseFp) setMerged(cached.data as T);
 
     (async () => {
       try {
@@ -464,10 +498,14 @@ export function usePageContent<T extends AnyObj = AnyObj>(pageKey: string, base:
         // anything) so a language/variant switch resolves to the correct base
         // without first flashing it mid-fetch. `out` starts as a clone of the
         // current-language base, so this is safe when nothing was overlaid.
-        if (!cancelled) setMerged(out as T);
-        void changed;
+        if (!cancelled) {
+          setMerged(out as T);
+          // Cache only when the DB actually overlaid something, so a transient
+          // empty/failed fetch never overwrites a good cache with bare static.
+          if (changed) _writePageLS(cacheKey, { fp: baseFp, data: out });
+        }
       } catch {
-        /* any failure → keep static base (already set) */
+        /* any failure → keep seeded value (cache or static), already set */
       }
     })();
 
