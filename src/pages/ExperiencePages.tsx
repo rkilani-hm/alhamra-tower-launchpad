@@ -283,15 +283,14 @@ export function Services() {
           </p>
         </div>
         <div style={{ maxWidth: 1360, margin: "0 auto", display: "grid",
-          gridTemplateColumns: "repeat(3,1fr)", gap: "clamp(12px,1.5vw,20px)" }} className="beyond-grid">
+          gridTemplateColumns: "repeat(2,1fr)", gap: "clamp(12px,1.5vw,20px)" }} className="beyond-grid">
           {([
             { fld: "shopping", href: "https://www.alhamracenter.com", ...c.beyond.shopping, src: "/assets/mall-atrium-skylight.jpg" },
-            { fld: "roofgarden", href: "https://www.alhamra.com.kw", ...c.beyond.roofgarden, src: "/assets/sky-lobby-panoramic.jpg" },
-            { fld: "hotel", href: "https://www.alhamra.com.kw", ...c.beyond.hotel, src: "/assets/lounge-at-window.jpg" },
-          ]).map(({ fld, kicker, title, sub, src, href }) => (
+            { fld: "roofgarden", comingSoon: true, ...c.beyond.roofgarden, src: "/assets/sky-lobby-panoramic.jpg" },
+          ]).map(({ fld, kicker, title, sub, src, href, comingSoon }) => (
             <a key={fld} className="beyond-card"
-              href={href} target="_blank" rel="noopener noreferrer"
-              style={{ position: "relative", aspectRatio: "4/5", overflow: "hidden", background: "#0c0b09", display: "block", textDecoration: "none", color: "inherit" }}>
+              {...(comingSoon ? { "aria-disabled": true } : { href, target: "_blank", rel: "noopener noreferrer" })}
+              style={{ position: "relative", aspectRatio: "4/5", overflow: "hidden", background: "#0c0b09", display: "block", textDecoration: "none", color: "inherit", cursor: comingSoon ? "default" : "pointer" }}>
               <SlotImage slot={`services.beyond.${fld}`} fallback={src} alt={title} loading="lazy"
                 className="beyond-img"
                 style={{ position: "absolute", inset: 0, width: "100%", height: "100%",
@@ -320,8 +319,14 @@ export function Services() {
                   fontFamily: FONT, fontSize: "10px", letterSpacing: "0.25em", textTransform: "uppercase",
                   color: "#fff", paddingTop: 4, borderTop: "1px solid rgba(184,184,182,0.2)",
                   transition: "border-color 0.3s ease" }}>
-                  <span><Editable id="page_prose:services:beyond.explore">{c.beyond.explore}</Editable></span>
-                  <span aria-hidden="true" className="beyond-arrow" style={{ transition: "transform 0.3s ease" }}>→</span>
+                  {comingSoon ? (
+                    <span>{lang === "ar" ? "قريباً" : "Coming Soon"}</span>
+                  ) : (
+                    <>
+                      <span><Editable id="page_prose:services:beyond.explore">{c.beyond.explore}</Editable></span>
+                      <span aria-hidden="true" className="beyond-arrow" style={{ transition: "transform 0.3s ease" }}>→</span>
+                    </>
+                  )}
                 </div>
               </div>
             </a>

@@ -25,6 +25,11 @@ export function Rv({ children, delay=0, style, className }: RvProps) {
 /* ── STATS BAR ───────────────────────────── */
 interface Stat { number: string; unit?: string; label: string; }
 export function StatsBar({ stats, editKey, editField = "stats" }: { stats: Stat[]; editKey?: string; editField?: string }) {
+  // Size the whole row uniformly, driven by the longest value so every cell
+  // in a row matches while the longest entry still fits.
+  const sizeFor = (l: number) => l <= 4 ? "clamp(36px,4vw,52px)" : l <= 9 ? "clamp(26px,2.8vw,40px)" : "clamp(19px,2.1vw,30px)";
+  const maxLen = stats.reduce((m, s) => Math.max(m, String(s.number ?? "").replace(/\s+/g, "").length), 0);
+  const numberSize = sizeFor(maxLen);
   return (
     <div className="stats-bar" style={{ gridTemplateColumns: `repeat(${stats.length},1fr)` }}>
       {stats.map(({ number, unit, label }, i) => (
@@ -34,7 +39,7 @@ export function StatsBar({ stats, editKey, editField = "stats" }: { stats: Stat[
             onMouseEnter={e=>((e.currentTarget as HTMLDivElement).style.background="#FAFAFA")}
             onMouseLeave={e=>((e.currentTarget as HTMLDivElement).style.background="#fff")}
           >
-            <div style={{ fontFamily:"'Century Gothic','AppleGothic','Gill Sans MT','Gill Sans',Futura,'Trebuchet MS',sans-serif", fontSize: ((v: string) => { const l = v.replace(/\s+/g, "").length; return l <= 4 ? "clamp(36px,4vw,52px)" : l <= 9 ? "clamp(26px,2.8vw,40px)" : "clamp(19px,2.1vw,30px)"; })(String(number ?? "")), fontWeight:300, lineHeight:1.1, color:"#1D1D1B", marginBottom:8 }}>
+            <div style={{ fontFamily:"'Century Gothic','AppleGothic','Gill Sans MT','Gill Sans',Futura,'Trebuchet MS',sans-serif", fontSize: numberSize, fontWeight:300, lineHeight:1.1, color:"#1D1D1B", marginBottom:8 }}>
               {editKey ? <Editable id={`page_prose:${editKey}:${editField}.${i}.number`}>{number}</Editable> : number}{unit && <span style={{ fontFamily:"'Century Gothic','AppleGothic','Gill Sans MT','Gill Sans',Futura,'Trebuchet MS',sans-serif", fontSize:"clamp(14px,2vw,20px)", fontWeight:200, color:"#6B6B6B" }}>{editKey ? <Editable id={`page_prose:${editKey}:${editField}.${i}.unit`}>{unit}</Editable> : unit}</span>}
             </div>
             <div style={{ fontFamily:"'Century Gothic','AppleGothic','Gill Sans MT','Gill Sans',Futura,'Trebuchet MS',sans-serif", fontSize: "10px", letterSpacing:"0.3em", textTransform:"uppercase", color:"#6B6B6B" }}>{editKey ? <Editable id={`page_prose:${editKey}:${editField}.${i}.label`}>{label}</Editable> : label}</div>
