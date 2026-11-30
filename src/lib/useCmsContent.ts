@@ -354,6 +354,20 @@ export function usePageContent<T extends AnyObj = AnyObj>(pageKey: string, base:
           changed = true;
         }
 
+        // Guard: CMS inline edits save page_prose rows like `stats.3.number`, and
+        // the dot-notation prose overlay (step 1) CREATES that array index — which
+        // resurrects a stat cell that was deliberately removed from the static
+        // base. Clamp the stat array back to the static length so the code stays
+        // the single source of truth for how many stats a row shows.
+        if (statTarget && Array.isArray(statTarget[statKey])) {
+          let baseNode: any = stableBase;
+          for (let i = 0; i < sp.length && baseNode != null; i++) baseNode = baseNode[sp[i]];
+          if (Array.isArray(baseNode) && statTarget[statKey].length > baseNode.length) {
+            statTarget[statKey] = statTarget[statKey].slice(0, baseNode.length);
+            changed = true;
+          }
+        }
+
         // 3. feature_cards → page's array fields (tenants/advantages/facilities/
         //    services/pillars). Align published rows to their saved sort_order so
         //    an unpublished row cannot shift every later card into the wrong box.
