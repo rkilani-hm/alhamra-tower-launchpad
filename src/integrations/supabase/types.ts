@@ -21,6 +21,7 @@ export type Database = {
           value_ar: string | null
           value_en: string | null
         }
+        ComputedFields: never
         Insert: {
           id?: string
           key: string
@@ -58,6 +59,7 @@ export type Database = {
           updated_by: string | null
           year: string | null
         }
+        ComputedFields: never
         Insert: {
           body_ar?: string | null
           body_en?: string | null
@@ -126,16 +128,17 @@ export type Database = {
           published_at: string
           published_by: string | null
           record_id: string
-          snapshot: Json
+          snapshot: NonNullable<Json>
           table_name: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           note?: string | null
           published_at?: string
           published_by?: string | null
           record_id: string
-          snapshot: Json
+          snapshot: NonNullable<Json>
           table_name: string
         }
         Update: {
@@ -144,7 +147,7 @@ export type Database = {
           published_at?: string
           published_by?: string | null
           record_id?: string
-          snapshot?: Json
+          snapshot?: NonNullable<Json>
           table_name?: string
         }
         Relationships: [
@@ -174,6 +177,7 @@ export type Database = {
           updated_at: string
           updated_by: string | null
         }
+        ComputedFields: never
         Insert: {
           body_ar?: string | null
           body_en?: string | null
@@ -234,6 +238,7 @@ export type Database = {
           updated_at: string
           updated_by: string | null
         }
+        ComputedFields: never
         Insert: {
           alt_ar?: string | null
           alt_en?: string | null
@@ -276,6 +281,7 @@ export type Database = {
           status: string
           subject: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -312,6 +318,7 @@ export type Database = {
           uploaded_by: string | null
           width: number | null
         }
+        ComputedFields: never
         Insert: {
           alt_ar?: string | null
           alt_en?: string | null
@@ -357,6 +364,7 @@ export type Database = {
           value_ar: string | null
           value_en: string | null
         }
+        ComputedFields: never
         Insert: {
           field_key: string
           field_type?: string
@@ -399,6 +407,7 @@ export type Database = {
           id: string
           role: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email?: string | null
@@ -428,6 +437,7 @@ export type Database = {
           value_ar: string | null
           value_en: string | null
         }
+        ComputedFields: never
         Insert: {
           field_key: string
           field_type?: string
@@ -470,6 +480,7 @@ export type Database = {
           updated_at: string
           updated_by: string | null
         }
+        ComputedFields: never
         Insert: {
           id?: string
           key: string
@@ -508,6 +519,7 @@ export type Database = {
           value_ar: string | null
           value_en: string | null
         }
+        ComputedFields: never
         Insert: {
           category_ar?: string | null
           category_en?: string | null
@@ -565,6 +577,7 @@ export type Database = {
           updated_at: string
           updated_by: string | null
         }
+        ComputedFields: never
         Insert: {
           display_ar?: string | null
           display_en?: string | null
@@ -630,6 +643,7 @@ export type Database = {
           updated_by: string | null
           year: string | null
         }
+        ComputedFields: never
         Insert: {
           body_ar?: string | null
           body_en?: string | null
@@ -680,7 +694,7 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      current_role: { Args: never; Returns: string }
+      current_role: { Args: Record<PropertyKey, never>; Returns: string }
     }
     Enums: {
       [_ in never]: never
