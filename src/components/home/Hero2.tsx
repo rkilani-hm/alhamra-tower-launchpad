@@ -1,4 +1,4 @@
-import { useRef, useEffect, useState } from "react";
+import { useRef, useEffect, useState, useMemo, useCallback } from "react";
 import { motion, useScroll, useTransform, useSpring } from "framer-motion";
 import { useT, useI18n } from "@/lib/i18n";
 import { useSlotVideoSrc, Editable, useEditMode } from "@/lib/EditMode";
@@ -30,9 +30,79 @@ function useLightHero() {
 }
 
 const HERO_OVERLAY = {
-  en: { line1: "Al Hamra", line2: "Tower", subtitle: "The Highest Business Address in Kuwait" },
-  ar: { line1: "الحمرا", line2: "برج", subtitle: "أرفع عنوان أعمال في الكويت" },
+  en: { line1: "Al Hamra", line2: "Tower", subtitle: "Discover a place where ambition meets distinction." },
+  ar: { line1: "الحمرا", line2: "برج", subtitle: "اكتشف مكاناً يلتقي فيه الطموح بالتميّز." },
 } as const;
+
+/* Every lockup line is justified to the same width with SVG textLength, which
+   only adds letter-spacing — a line wider than the target gets its words
+   squeezed together instead. So each line is measured first: anything too wide
+   is wrapped at the word boundary nearest its midpoint, and a single word that
+   still overflows is scaled down. The lockup therefore never crushes copy,
+   whatever an editor types into the Content Studio. */
+const HERO_TEXT_WIDTH = 940;
+const HERO_LINE_GAP   = 54;
+const SVG_NS = "http://www.w3.org/2000/svg";
+
+function useHeroTextMeasurer() {
+  const svgRef = useRef<SVGSVGElement | null>(null);
+  // Font metrics change once the brand face loads, so re-measure at that point.
+  const [fontsReady, setFontsReady] = useState(false);
+
+  useEffect(() => {
+    let alive = true;
+    document.fonts?.ready
+      .then(() => alive && setFontsReady(true))
+      .catch(() => alive && setFontsReady(true));
+    return () => {
+      alive = false;
+      svgRef.current?.remove();
+      svgRef.current = null;
+    };
+  }, []);
+
+  const measure = useCallback((text: string, size: number, weight: number) => {
+    if (!text) return 0;
+    if (!svgRef.current) {
+      const svg = document.createElementNS(SVG_NS, "svg");
+      svg.setAttribute("aria-hidden", "true");
+      svg.style.cssText = "position:absolute;left:-9999px;top:0;width:0;height:0";
+      document.body.appendChild(svg);
+      svgRef.current = svg;
+    }
+    const t = document.createElementNS(SVG_NS, "text");
+    t.textContent = text;
+    t.style.fontFamily = "var(--font-brand)";
+    t.style.fontSize = String(size);
+    t.setAttribute("font-weight", String(weight));
+    svgRef.current.appendChild(t);
+    const width = t.getComputedTextLength();
+    t.remove();
+    return width || 0;
+  }, []);
+
+  return { measure, fontsReady };
+}
+
+/** Split a line into at most two at the word boundary nearest its midpoint. */
+function wrapHeroLine(text: string, measure: (t: string, s: number, w: number) => number, size: number, weight: number) {
+  if (measure(text, size, weight) <= HERO_TEXT_WIDTH) return [text];
+  const words = text.split(/\s+/).filter(Boolean);
+  if (words.length < 2) return [text];
+  let best = 1;
+  let bestDiff = Infinity;
+  for (let i = 1; i < words.length; i++) {
+    const diff = Math.abs(words.slice(0, i).join(" ").length - text.length / 2);
+    if (diff < bestDiff) { bestDiff = diff; best = i; }
+  }
+  return [words.slice(0, best).join(" "), words.slice(best).join(" ")];
+}
+
+/** Shrink a line that no wrap can fit (a single long word) to the target width. */
+function fitHeroSize(text: string, measure: (t: string, s: number, w: number) => number, size: number, weight: number) {
+  const width = measure(text, size, weight);
+  return width > HERO_TEXT_WIDTH ? Math.max(20, size * (HERO_TEXT_WIDTH / width) * 0.98) : size;
+}
 
 export function Hero2() {
   const t = useT();
@@ -40,20 +110,39 @@ export function Hero2() {
   const { enabled } = useEditMode();
   const ov = usePageContent<any>("home2hero", (HERO_OVERLAY as any)[lang] ?? HERO_OVERLAY.en, lang);
   const isAr = lang === "ar";
-  // Three hero lines forced to the same width via SVG textLength. EN is
-  // uppercased and letter-spacing auto-stretches each line to match; AR keeps
-  // natural (connected) glyphs centred, since Arabic must not be letter-spread.
-  const heroLines = isAr
-    ? [
-        { t: ov.line1, size: 150, weight: 300, y: 130, op: 1 },
-        { t: ov.line2, size: 104, weight: 700, y: 254, op: 1 },
-        { t: ov.subtitle, size: 46, weight: 300, y: 340, op: 0.9 },
-      ]
-    : [
-        { t: ov.line1.toUpperCase(), size: 150, weight: 300, y: 125, op: 1 },
-        { t: ov.line2.toUpperCase(), size: 92, weight: 700, y: 250, op: 1 },
-        { t: ov.subtitle.toUpperCase(), size: 44, weight: 300, y: 338, op: 0.9 },
-      ];
+  const { measure: measureHeroText, fontsReady } = useHeroTextMeasurer();
+  // Lines forced to the same width via SVG textLength. EN is uppercased and
+  // letter-spacing auto-stretches each line to match; AR keeps natural
+  // (connected) glyphs centred, since Arabic must not be letter-spread.
+  const { lines: heroLines, height: heroHeight } = useMemo(() => {
+    const base = isAr
+      ? [
+          { t: ov.line1 as string, size: 150, weight: 300, y: 130, op: 1 },
+          { t: ov.line2 as string, size: 104, weight: 700, y: 254, op: 1 },
+        ]
+      : [
+          { t: (ov.line1 as string).toUpperCase(), size: 150, weight: 300, y: 125, op: 1 },
+          { t: (ov.line2 as string).toUpperCase(), size: 92, weight: 700, y: 250, op: 1 },
+        ];
+    const subSize = isAr ? 46 : 44;
+    const subTop  = isAr ? 340 : 338;
+    const sub     = isAr ? (ov.subtitle as string) : (ov.subtitle as string).toUpperCase();
+    const parts   = wrapHeroLine(sub, measureHeroText, subSize, 300);
+    const subY    = parts.map((_, i) =>
+      subTop - (HERO_LINE_GAP * (parts.length - 1)) / 2 + i * HERO_LINE_GAP,
+    );
+    const lines = [
+      ...base.map((l) => ({ ...l, size: fitHeroSize(l.t, measureHeroText, l.size, l.weight) })),
+      ...parts.map((t, i) => ({
+        t,
+        size: fitHeroSize(t, measureHeroText, subSize, 300),
+        weight: 300,
+        y: subY[i],
+        op: 0.9,
+      })),
+    ];
+    return { lines, height: 370 + (parts.length - 1) * HERO_LINE_GAP };
+  }, [ov.line1, ov.line2, ov.subtitle, isAr, measureHeroText, fontsReady]);
   // Legacy single hero video (set via the old CMS slot) — used as the fallback
   // when the multi-media gallery is empty, so nothing is lost.
   const heroVideoSrc = useSlotVideoSrc("home.heroVideo", "/assets/tower-drone.mp4");
@@ -126,7 +215,7 @@ export function Hero2() {
           aria-label={`${ov.line1} ${ov.line2}. ${ov.subtitle}`}
         >
           <svg
-            viewBox="0 0 1000 370"
+            viewBox={`0 0 1000 ${heroHeight}`}
             role="img"
             aria-hidden="true"
             style={{
@@ -141,7 +230,7 @@ export function Hero2() {
                 x={isAr ? 500 : 30}
                 y={l.y}
                 textAnchor={isAr ? "middle" : "start"}
-                {...(isAr ? {} : { textLength: 940, lengthAdjust: "spacing" as const })}
+                {...(isAr ? {} : { textLength: HERO_TEXT_WIDTH, lengthAdjust: "spacing" as const })}
                 style={{
                   fontFamily: "var(--font-brand)",
                   fontSize: l.size,
