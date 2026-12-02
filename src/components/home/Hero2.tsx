@@ -30,7 +30,7 @@ function useLightHero() {
 }
 
 const HERO_OVERLAY = {
-  en: { line1: "Al Hamra", line2: "Tower", subtitle: "Discover a place where ambition meets distinction." },
+  en: { line1: "Al Hamra", line2: "Tower", subtitle: "Where ambition meets distinction" },
   ar: { line1: "الحمرا", line2: "برج", subtitle: "اكتشف مكاناً يلتقي فيه الطموح بالتميّز." },
 } as const;
 
