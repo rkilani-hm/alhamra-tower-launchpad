@@ -31,7 +31,7 @@ const CONTENT: Record<string, {
 }> = {
   en: {
     eyebrow: "A SPACE FOR YOUR AMBITION",
-    heading: "Premium Office Spaces",
+    heading: "Offices with a Higher Perspective",
     bannerLines: ["Every office.", "Every corner.", "An unbroken horizon."],
     plan: "Floor plan",
     configs: [
