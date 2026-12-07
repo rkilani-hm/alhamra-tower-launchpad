@@ -30,7 +30,7 @@ const CONTENT: Record<string, {
   eyebrow: string; heading: string; bannerLines: string[]; plan: string; configs: Config[];
 }> = {
   en: {
-    eyebrow: "Available Configurations",
+    eyebrow: "A SPACE FOR YOUR AMBITION",
     heading: "Premium Office Spaces",
     bannerLines: ["Every office.", "Every corner.", "An unbroken horizon."],
     plan: "Floor plan",
