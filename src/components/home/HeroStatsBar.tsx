@@ -24,7 +24,7 @@ type Stat = { label: string; n: string; u?: string; sub: string };
 
 const CONTENT: Record<string, { eyebrow: string; stats: Stat[] }> = {
   en: {
-    eyebrow: "By the Numbers",
+    eyebrow: "THE MEASURE OF AN ICON",
     stats: [
       { label: "Height", n: "413", u: "m", sub: "Kuwait's Tallest Landmark" },
       { label: "Floors", n: "80", sub: "Premium Offices & Executive Spaces" },
