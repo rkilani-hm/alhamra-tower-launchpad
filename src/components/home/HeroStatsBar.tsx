@@ -27,7 +27,7 @@ const CONTENT: Record<string, { eyebrow: string; stats: Stat[] }> = {
     eyebrow: "By the Numbers",
     stats: [
       { label: "Height", n: "413", u: "m", sub: "Kuwait's Tallest Landmark" },
-      { label: "Floors", n: "80", sub: "Office, executive and sky levels" },
+      { label: "Floors", n: "80", sub: "Premium Offices & Executive Spaces" },
       { label: "Leading Companies", n: "50", u: "+", sub: "Institutions in residence" },
       { label: "Operations", n: "24/7", sub: "Concierge and security" },
     ],
