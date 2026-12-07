@@ -39,7 +39,7 @@ const CONTENT: Record<string, {
         points: ["Distinctive Corner Layouts", "Panoramic city views", "Private meeting room"] },
       { tier: "Configuration 02", title: "An Entire Floor, Your Own", size: "1,200 – 1,800 m²",
         points: ["The privacy of an exclusive floor", "Dedicated elevator access", "- A bespoke reception to welcome your guests"] },
-      { tier: "Configuration 03", title: "Corporate Headquarters", size: "3,000+ m²",
+      { tier: "Configuration 03", title: "A Headquarters of Distinction", size: "3,000+ m²",
         points: ["Multi-floor lease opportunity", "Building signage rights", "Dedicated parking levels"] },
     ],
   },
