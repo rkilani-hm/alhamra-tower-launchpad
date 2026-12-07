@@ -575,7 +575,7 @@ const LEASING_CONTENT = {
         title: "Corporate Headquarters",
         size: "3,000+ m²",
         bullets: [
-          "Multi-floor lease opportunity",
+          "A corporate presence spanning multiple floors",
           "Building signage rights",
           "Dedicated parking levels",
         ],
