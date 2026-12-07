@@ -29,7 +29,7 @@ const CONTENT: Record<string, { eyebrow: string; stats: Stat[] }> = {
       { label: "Height", n: "413", u: "m", sub: "Kuwait's Tallest Landmark" },
       { label: "Floors", n: "80", sub: "Premium Offices & Executive Spaces" },
       { label: "Leading Companies", n: "50", u: "+", sub: "Home to Distinguished Businesses" },
-      { label: "Operations", n: "24/7", sub: "Concierge and security" },
+      { label: "Operations", n: "24/7", sub: "Concierge & Security" },
     ],
   },
   ar: {
