@@ -37,8 +37,8 @@ const CONTENT: Record<string, {
     configs: [
       { tier: "Configuration 01", title: "Executive Suites", size: "250 – 500 m²",
         points: ["Distinctive Corner Layouts", "Panoramic city views", "Private meeting room"] },
-      { tier: "Configuration 02", title: "Full Floor", size: "1,200 – 1,800 m²",
-        points: ["Exclusive whole-floor lease", "Dedicated elevator access", "Bespoke reception"] },
+      { tier: "Configuration 02", title: "An Entire Floor, Your Own", size: "1,200 – 1,800 m²",
+        points: ["The privacy of an exclusive floor", "Dedicated elevator access", "- A bespoke reception to welcome your guests"] },
       { tier: "Configuration 03", title: "Corporate Headquarters", size: "3,000+ m²",
         points: ["Multi-floor lease opportunity", "Building signage rights", "Dedicated parking levels"] },
     ],
