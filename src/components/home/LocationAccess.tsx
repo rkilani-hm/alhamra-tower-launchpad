@@ -29,7 +29,7 @@ const CONTENT: Record<string, {
   en: {
     eyebrow: "Location, Access and Experience",
     heading: "Minutes from everything that matters.",
-    intro: "Sharq District, at the centre of Kuwait City's government, financial and diplomatic quarter.",
+    intro: "Located in Sharq, Al Hamra stands at the heart of Kuwait City’s business landscape, surrounded by government institutions, financial centres and diplomatic missions.",
     topImg: "/assets/kuwait-waterfront.jpg",
     facts: [
       { n: "5 min", l: "To the government & ministries district" },
