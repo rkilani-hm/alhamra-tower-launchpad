@@ -34,7 +34,7 @@ const CONTENT: Record<string, {
     facts: [
       { n: "5 Minutes", l: " From the government and ministries district" },
       { n: "Valet", l: "A seamless welcome at the main entrance" },
-      { n: "Floor 55", l: "Sky-lobby event hall" },
+      { n: "Floor 55", l: "An elevated setting for exceptional occasions" },
       { n: "Floor 36", l: "Al Hamra Business Centre" },
     ],
     accessTitle: "Location & Access",
