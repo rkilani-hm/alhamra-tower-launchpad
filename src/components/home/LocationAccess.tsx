@@ -32,8 +32,8 @@ const CONTENT: Record<string, {
     intro: "Located in Sharq, Al Hamra stands at the heart of Kuwait City’s business landscape, surrounded by government institutions, financial centres and diplomatic missions.",
     topImg: "/assets/kuwait-waterfront.jpg",
     facts: [
-      { n: "5 min", l: "To the government & ministries district" },
-      { n: "Valet", l: "Arrival at the main entrance" },
+      { n: "5 Minutes", l: " From the government and ministries district" },
+      { n: "Valet", l: "A seamless welcome at the main entrance" },
       { n: "Floor 55", l: "Sky-lobby event hall" },
       { n: "Floor 36", l: "Al Hamra Business Centre" },
     ],
