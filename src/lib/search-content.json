@@ -3,7 +3,7 @@
     {
       "path": "/",
       "title": "Home",
-      "text": "ALHAMRA TOWER WHERE AMBITION MEETS DISTINCTION THE MEASURE OF AN ICON Height 0 m Kuwait's Tallest Landmark Floors 0 Premium Offices & Executive Spaces Leading Companies 0 + Home to Distinguished Businesses DEDICATED ATTENTION 24/7 Concierge & Security A SPACE FOR YOUR AMBITION Offices with a Higher Perspective Office Space 250 – 500 m² Distinctive corner layouts Panoramic views across the city and the Gulf A private meeting room Floor plan An Entire Floor, Your Own 1,200 – 1,750 m² The privacy of an exclusive floor Dedicated elevator access Bespoke reception Floor plan A Headquarters of Distinction 3,000+ m² A corporate presence spanning multiple floors A landmark presence with building signage rights Dedicated parking levels Floor plan An Expansive Outlook Natural light flows through floor-to-ceiling glazing, revealing sweeping views of Kuwait City and the Arabian Gulf; a sense of openness that extends beyond the working day. An Arrival of Your Own A private reception at the lift lobby creates a personalised welcome for businesses occupying an entire floor. Space to Take Shape From individual offices to headquarters spanning several floors, column-free layouts offer the freedom to shape a workplace around each business. The heart of Kuwait city Location, Access and Experience Sharq District, at the centre of Kuwait City's government, financial and diplomatic quarter 5 Minutes To the government & ministries district Valet Parking A seamless welcome at the main entrance Floor 55 Sky-lobby event hall Floor 36 Al Hamra Business Centre Location & Access Location Set within the capital’s commercial heart, Al Hamra brings business closer to Kuwait’s leading banks and government institutions. Access Ten entrances and direct connections to the main roads make arrival seamless. More than 2,000 parking spaces, lift access to every floor and a direct link to the Shopping Center bring convenience to the working day, supported by secure, controlled access. Experience Business Centre, Floor 36 A setting for ideas, dialogue and collaboration, with fully equipped meeting rooms, training spaces and conference halls serving the Tower’s business community. Sky Lobby, Floor 55 An entire floor above the city, setting the scene for memorable receptions, launches and corporate gatherings. Valet Parking Attentive service from arrival to departure. Request your car via QR code from the comfort of your office, ready for your onward journey. Enter the world of Al Hamra One Address. Many Dimensions. Remarkable architecture, a thriving business community and attentive service come together in one landmark destination. The Tower Designed by Skidmore, Owings & Merrill, its sculpted form brings together architectural artistry, structural precision and a considered response to Kuwait’s climate. Discover the Tower The Corporate Environment Expansive floor plates, engineered vertical movement and a digital backbone built for institutions Discover the Workplace An Exceptional Experience Concierge service around the clock. Building systems that hold operations steady, without interruption Enjoy the Services Leasing A limited number of office suites remain. Private viewings arranged by appointment View the Spaces Beyond the Tower Al Hamra Shopping Center Retail, dining, cinema and everyday services, directly beneath the tower Al Hamra Shopping Centre Awards Recognition & Certification An address validated by the industry, and operated to certified international standards 2012 CTBUH Award Best Tall Building, Middle East 2011 Time Magazine Best Inventions of the Year 2014 Emirates Glass LEAF Award International architecture recognition 2019 World Architecture Festival Completed Buildings Certified Operations Managed to certified international standards for quality, safety and environmental management (ISO) Leasing Opportunities Make Al Hamra your next address A select number of spaces are now available Submit Inquiry Phone +965 1829000 Email leasing@alhamra.com.kw Hours Sun – Thu · 8:30 AM – 4:00 PM Address Jaber Al-Mubarak Street, Sharq, Kuwait City"
+      "text": "ALHAMRA TOWER WHERE AMBITION MEETS DISTINCTION THE MEASURE OF AN ICON Height 0 m Kuwait's Tallest Landmark Floors 0 Premium Offices & Executive Spaces Leading Companies 0 + Home to Distinguished Businesses DEDICATED ATTENTION 24/7 Concierge & Security A SPACE FOR YOUR AMBITION Offices with a Higher Perspective Office Space 250 – 500 m² Distinctive corner layouts Panoramic views across the city and the Gulf A private meeting room Floor plan An Entire Floor, Your Own 1,200 – 1,750 m² The privacy of an exclusive floor Dedicated elevator access Bespoke reception Floor plan A Headquarters of Distinction 3,000+ m² A corporate presence spanning multiple floors A landmark presence with building signage rights Dedicated parking levels Floor plan An Expansive Outlook Natural light flows through floor-to-ceiling glazing, revealing sweeping views of Kuwait City and the Arabian Gulf; a sense of openness that extends beyond the working day. An Arrival of Your Own A private reception at the lift lobby creates a personalised welcome for businesses occupying an entire floor. Space to Take Shape From individual offices to headquarters spanning several floors, column-free layouts offer the freedom to shape a workplace around each business. The heart of Kuwait city Location, Access and Experience Sharq District, at the centre of Kuwait City's government, financial and diplomatic quarter 5 Minutes To the government & ministries district Valet Parking A seamless welcome at the main entrance Floor 55 Sky-lobby event hall Floor 36 Al Hamra Business Centre Location & Access Location Set within the capital’s commercial heart, Al Hamra brings business closer to Kuwait’s leading banks and government institutions. Access Ten entrances and direct connections to the main roads make arrival seamless. More than 2,000 parking spaces, lift access to every floor and a direct link to the Shopping Center bring convenience to the working day, supported by secure, controlled access. Experience Business Centre, Floor 36 A setting for ideas, dialogue and collaboration, with fully equipped meeting rooms, training spaces and conference halls serving the Tower’s business community. Sky Lobby, Floor 55 An entire floor above the city, setting the scene for memorable receptions, launches and corporate gatherings. Valet Parking Attentive service from arrival to departure. Request your car via QR code from the comfort of your office, ready for your onward journey. Enter the world of Al Hamra One Address. Many Dimensions. Remarkable architecture, a thriving business community and attentive service come together in one landmark destination. The Tower Designed by Skidmore, Owings & Merrill, its sculpted form brings together architectural artistry, structural precision and a considered response to Kuwait’s climate. Discover the Tower The Workplace Generous office layouts and integrated technology come together in a thoughtfully designed environment, supporting the rhythm of the working day. Discover the Workplace An Exceptional Experience Concierge service around the clock. Building systems that hold operations steady, without interruption Enjoy the Services Leasing A limited number of office suites remain. Private viewings arranged by appointment View the Spaces Beyond the Tower Al Hamra Shopping Center Retail, dining, cinema and everyday services, directly beneath the tower Al Hamra Shopping Centre Awards Recognition & Certification An address validated by the industry, and operated to certified international standards 2012 CTBUH Award Best Tall Building, Middle East 2011 Time Magazine Best Inventions of the Year 2014 Emirates Glass LEAF Award International architecture recognition 2019 World Architecture Festival Completed Buildings Certified Operations Managed to certified international standards for quality, safety and environmental management (ISO) Leasing Opportunities Make Al Hamra your next address A select number of spaces are now available Submit Inquiry Phone +965 1829000 Email leasing@alhamra.com.kw Hours Sun – Thu · 8:30 AM – 4:00 PM Address Jaber Al-Mubarak Street, Sharq, Kuwait City"
     },
     {
       "path": "/tower",
@@ -67,91 +67,582 @@
     }
   ],
   "cms": {
-    "spec_rows": [
+    "section_fields": [
       {
-        "category_en": "Structure",
-        "label_en": "",
+        "section_key": "nav",
+        "field_key": "sub.servicesFull",
+        "value_en": "Services & Facilities"
+      },
+      {
+        "section_key": "hero",
+        "field_key": "title",
         "value_en": ""
       },
       {
-        "category_en": "Structure",
-        "label_en": "Pile depth range",
-        "value_en": "22 to 27 m"
+        "section_key": "nav",
+        "field_key": "cta",
+        "value_en": "Leasing Inquiry"
       },
       {
-        "category_en": "Structure",
-        "label_en": "Structural steel",
-        "value_en": "6,000 tons"
+        "section_key": "founderQuote",
+        "field_key": "kicker",
+        "value_en": "The Architectural Gesture"
       },
       {
-        "category_en": "Structure",
-        "label_en": "Raft thickness",
-        "value_en": "4.0 m"
+        "section_key": "founderQuote",
+        "field_key": "attribution",
+        "value_en": "Al Hamra Real Estate Company"
       },
       {
-        "category_en": "Height",
+        "section_key": "founderQuote",
+        "field_key": "role",
+        "value_en": "Development Team"
+      },
+      {
+        "section_key": "credentials",
+        "field_key": "architect",
+        "value_en": "Architect of Record"
+      },
+      {
+        "section_key": "founderQuote",
+        "field_key": "quote",
+        "value_en": "We wanted to deliver an achievement that embodies our capabilities in Kuwait — not only in reaching a soaring height, but in distinction through architectural and engineering innovation."
+      },
+      {
+        "section_key": "contactStrip",
+        "field_key": "phoneValue",
+        "value_en": "+965 1829000"
+      },
+      {
+        "section_key": "contactStrip",
+        "field_key": "kicker",
+        "value_en": "Enquire"
+      },
+      {
+        "section_key": "language",
+        "field_key": "ar",
+        "value_en": "العربية"
+      },
+      {
+        "section_key": "language",
+        "field_key": "en",
+        "value_en": "English"
+      },
+      {
+        "section_key": "hero",
+        "field_key": "description",
+        "value_en": "The address that defines Kuwait's most distinguished institutions, sovereign tenants, and global luxury brandss"
+      },
+      {
+        "section_key": "contactStrip",
+        "field_key": "phone",
+        "value_en": "Phone"
+      },
+      {
+        "section_key": "gulf",
+        "field_key": "topLabel",
+        "value_en": "Arabian Gulf · Sharq District · Kuwait City"
+      },
+      {
+        "section_key": "gulf",
+        "field_key": "coordLat",
+        "value_en": "29°22'N"
+      },
+      {
+        "section_key": "gulf",
+        "field_key": "coordLng",
+        "value_en": "47°58'E"
+      },
+      {
+        "section_key": "gulf",
+        "field_key": "coordLabel",
+        "value_en": "The exact location of ambition"
+      },
+      {
+        "section_key": "gulf",
+        "field_key": "factLabel",
+        "value_en": "Gulf to tower"
+      },
+      {
+        "section_key": "contactStrip",
+        "field_key": "email",
+        "value_en": "Email"
+      },
+      {
+        "section_key": "contactStrip",
+        "field_key": "hours",
+        "value_en": "Hours"
+      },
+      {
+        "section_key": "contactStrip",
+        "field_key": "address",
+        "value_en": "Address"
+      },
+      {
+        "section_key": "contactStrip",
+        "field_key": "emailValue",
+        "value_en": "leasing@alhamra.com.kw"
+      },
+      {
+        "section_key": "gulf",
+        "field_key": "factQuote",
+        "value_en": "\"Visible from every shore of the city. The landmark that orients you.\""
+      },
+      {
+        "section_key": "stats",
+        "field_key": "kicker",
+        "value_en": "By the Numbers"
+      },
+      {
+        "section_key": "experience",
+        "field_key": "cards.tower.title",
+        "value_en": "The Tower"
+      },
+      {
+        "section_key": "experience",
+        "field_key": "cards.tower.cta",
+        "value_en": "Discover the Tower"
+      },
+      {
+        "section_key": "experience",
+        "field_key": "cards.architecture.cta",
+        "value_en": "Discover the Workplace"
+      },
+      {
+        "section_key": "experience",
+        "field_key": "cards.leasing.title",
+        "value_en": "Leasing"
+      },
+      {
+        "section_key": "experience",
+        "field_key": "cards.business.desc",
+        "value_en": "Concierge service around the clock. Building systems that hold operations steady, without interruption"
+      },
+      {
+        "section_key": "experience",
+        "field_key": "cards.architecture.title",
+        "value_en": "The Workplace"
+      },
+      {
+        "section_key": "floorplan",
+        "field_key": "ground.desc",
+        "value_en": "Corner positions with panoramic Gulf views, a private reception and executive amenities. Available shell and core or fully finished"
+      },
+      {
+        "section_key": "experience",
+        "field_key": "cards.tower.kicker",
+        "value_en": ""
+      },
+      {
+        "section_key": "experience",
+        "field_key": "cards.architecture.kicker",
+        "value_en": ""
+      },
+      {
+        "section_key": "experience",
+        "field_key": "cards.business.kicker",
+        "value_en": ""
+      },
+      {
+        "section_key": "experience",
+        "field_key": "cards.leasing.kicker",
+        "value_en": ""
+      },
+      {
+        "section_key": "experience",
+        "field_key": "cards.leasing.desc",
+        "value_en": "A limited number of office suites remain. Private viewings arranged by appointment"
+      },
+      {
+        "section_key": "floorplan",
+        "field_key": "mezzanine.desc",
+        "value_en": "An entire floor plate with its own elevator lobby and dedicated reception, 360 degree views and full branding integration at the lift doors"
+      },
+      {
+        "section_key": "floorplan",
+        "field_key": "basement1.desc",
+        "value_en": "Contiguous floors linked by internal staircases, with a dedicated reception, dedicated parking levels and building signage rights available"
+      },
+      {
+        "section_key": "experience",
+        "field_key": "kicker",
+        "value_en": "Enter the world of Al Hamra"
+      },
+      {
+        "section_key": "floorplan",
+        "field_key": "ground.label",
+        "value_en": ""
+      },
+      {
+        "section_key": "experience",
+        "field_key": "cards.tower.desc",
+        "value_en": "Designed by Skidmore, Owings & Merrill, its sculpted form brings together architectural artistry, structural precision and a considered response to Kuwait’s climate."
+      },
+      {
+        "section_key": "floorplan",
+        "field_key": "ground.tags",
+        "value_en": "250 to 500 m2"
+      },
+      {
+        "section_key": "floorplan",
+        "field_key": "basement2.label",
+        "value_en": ""
+      },
+      {
+        "section_key": "floorplan",
+        "field_key": "mezzanine.label",
+        "value_en": ""
+      },
+      {
+        "section_key": "floorplan",
+        "field_key": "basement1.label",
+        "value_en": ""
+      },
+      {
+        "section_key": "experience",
+        "field_key": "cards.business.cta",
+        "value_en": "Enjoy the Services"
+      },
+      {
+        "section_key": "experience",
+        "field_key": "title",
+        "value_en": "One Address. Many Dimensions."
+      },
+      {
+        "section_key": "floorplan",
+        "field_key": "mezzanine.tags",
+        "value_en": "1,200 to 1,750 m2"
+      },
+      {
+        "section_key": "floorplan",
+        "field_key": "basement1.tags",
+        "value_en": "3,000+ m2, across contiguous floors"
+      },
+      {
+        "section_key": "experience",
+        "field_key": "cards.business.title",
+        "value_en": "An Exceptional Experience"
+      },
+      {
+        "section_key": "experience",
+        "field_key": "cards.leasing.cta",
+        "value_en": "View the Spaces"
+      },
+      {
+        "section_key": "experience",
+        "field_key": "cards.architecture.desc",
+        "value_en": "Generous office layouts and integrated technology come together in a thoughtfully designed environment, supporting the rhythm of the working day."
+      },
+      {
+        "section_key": "experience",
+        "field_key": "subtitle",
+        "value_en": "Remarkable architecture, a thriving business community and attentive service come together in one landmark destination."
+      },
+      {
+        "section_key": "floorplan",
+        "field_key": "basement2.desc",
+        "value_en": "Second basement level — extensive parking, loading bays, and service infrastructure for the complex."
+      },
+      {
+        "section_key": "floorplan",
+        "field_key": "basement2.tags",
+        "value_en": "Parking · Services · Logistics"
+      },
+      {
+        "section_key": "floorplan",
+        "field_key": "legend.0",
+        "value_en": "Occupied — Retail"
+      },
+      {
+        "section_key": "floorplan",
+        "field_key": "legend.2",
+        "value_en": "Vacant / Available"
+      },
+      {
+        "section_key": "floorplan",
+        "field_key": "footer",
+        "value_en": "Al Hamra Business Tower · Kuwait City"
+      },
+      {
+        "section_key": "floorplan",
+        "field_key": "basement1.level",
+        "value_en": "Corporate Headquarters"
+      },
+      {
+        "section_key": "floorConfigs",
+        "field_key": "items.c2.size",
+        "value_en": "1,200–1,750 m²"
+      },
+      {
+        "section_key": "floorplan",
+        "field_key": "legend.1",
+        "value_en": "services"
+      },
+      {
+        "section_key": "floorplan",
+        "field_key": "legendTitle",
+        "value_en": ""
+      },
+      {
+        "section_key": "floorplan",
+        "field_key": "mezzanine.level",
+        "value_en": "Full Floor"
+      },
+      {
+        "section_key": "closingBand",
+        "field_key": "headline",
+        "value_en": "Secure Your Position in Al Hamra"
+      },
+      {
+        "section_key": "closingBand",
+        "field_key": "ctaPrimary",
+        "value_en": "Submit Inquiry"
+      },
+      {
+        "section_key": "floorplan",
+        "field_key": "basement2.level",
+        "value_en": "Car Park"
+      },
+      {
+        "section_key": "floorplan",
+        "field_key": "ground.level",
+        "value_en": "Executive Suites"
+      },
+      {
+        "section_key": "contactStrip",
+        "field_key": "addressValue",
+        "value_en": "Jaber Al-Mubarak Street, Sharq, Kuwait City"
+      },
+      {
+        "section_key": "contactStrip",
+        "field_key": "hoursValue",
+        "value_en": "Sun – Thu · 8:30 AM – 4:00 PM"
+      }
+    ],
+    "timeline_entries": [
+      {
+        "collection": "towerRising.eras",
+        "year": "٢٠٠٨",
+        "title_en": "The Lobby Rises",
+        "body_en": "The lamella is built, a web of 24 metre curved elements arching outward from the core, cast in fiberglass formwork fabricated directly from 3D parametric models. It opens a column free lobby of 900 square metres. Engineers run non linear buckling analyses on every member before it carries load"
+      },
+      {
+        "collection": "towerRising.eras",
+        "year": "٢٠٠٤",
+        "title_en": "The Site is Set",
+        "body_en": "A mixed use complex with a 200 metre tower is designed by Al Jazera Consultants. Excavation begins and 289 cast in place bored piles are sunk 22 to 27 metres into Kuwait's silty sand. Once the pour starts, the foundation work cannot stop"
+      },
+      {
+        "collection": "towerRising.eras",
+        "year": "٢٠٠٥",
+        "title_en": "The Height Doubles",
+        "body_en": "Kuwait City Municipality raises the maximum allowable building height to 400 metres. The client group engages Skidmore, Owings and Merrill to design a landmark. SOM begins concept design with the contractor already working below"
+      },
+      {
+        "collection": "towerRising.eras",
+        "year": "٢٠٠٦",
+        "title_en": "The Form Emerges",
+        "body_en": "SOM subtracts a spiralling quadrant from a prismatic volume and rotates it at every level above. Two hyperbolic paraboloid walls appear, the flared ribbons. The geometry turns the building transparent toward the Gulf and solid toward the desert. Construction begins"
+      },
+      {
+        "collection": "towerRising.eras",
+        "year": "٢٠١١",
+        "title_en": "Kuwait's Skyline Changes",
+        "body_en": "Al Hamra Tower tops out at 412.6 metres, among the ten tallest buildings in the world at completion. 258,000 square metres of Jura limestone stand finished in Sharq. Kuwait City has a new landmark"
+      }
+    ],
+    "stat_counters": [
+      {
+        "group_key": "workplace",
+        "stat_key": "workplace_0",
+        "display_en": "50+",
+        "label_en": "Leading Companies",
+        "sub_en": "",
+        "unit_en": ""
+      },
+      {
+        "group_key": "invitation",
+        "stat_key": "invitation_0",
+        "display_en": "80",
+        "label_en": "Floors occupied",
+        "sub_en": "",
+        "unit_en": "+"
+      },
+      {
+        "group_key": "workplace",
+        "stat_key": "workplace_1",
+        "display_en": "95%",
+        "label_en": "Occupancy Rate",
+        "sub_en": "",
+        "unit_en": ""
+      },
+      {
+        "group_key": "workplace",
+        "stat_key": "workplace_2",
+        "display_en": "24/7",
+        "label_en": "Building Operations",
+        "sub_en": "",
+        "unit_en": ""
+      },
+      {
+        "group_key": "home",
+        "stat_key": "floors",
+        "display_en": "80",
+        "label_en": "80 floors",
+        "sub_en": "A business destination of refined offices and retail",
+        "unit_en": "Floors"
+      },
+      {
+        "group_key": "home",
+        "stat_key": "limestone",
+        "display_en": "258,000",
+        "label_en": "Jura Limestone",
+        "sub_en": "Largest stone-clad façade ever built",
+        "unit_en": " m²"
+      },
+      {
+        "group_key": "home",
+        "stat_key": "skyLounge",
+        "display_en": "351",
+        "label_en": "Sky Lounge Elevation",
+        "sub_en": "Highest dining and event floor in Kuwait",
+        "unit_en": " m"
+      },
+      {
+        "group_key": "home",
+        "stat_key": "year",
+        "display_en": "2011",
+        "label_en": "Year Completed",
+        "sub_en": "Engineered by SOM San Francisco",
+        "unit_en": null
+      },
+      {
+        "group_key": "towerDesign",
+        "stat_key": "towerDesign_0",
+        "display_en": "",
+        "label_en": "",
+        "sub_en": "",
+        "unit_en": ""
+      },
+      {
+        "group_key": "towerRising",
+        "stat_key": "towerRising_0",
+        "display_en": "258,000 m2",
+        "label_en": "World record limestone cladding",
+        "sub_en": "",
+        "unit_en": ""
+      },
+      {
+        "group_key": "home",
+        "stat_key": "height",
+        "display_en": "413",
+        "label_en": "412 meters rising",
+        "sub_en": "Kuwait's tallest monument — reshaping the city skyline",
+        "unit_en": " meter"
+      },
+      {
+        "group_key": "towerOverview",
+        "stat_key": "towerOverview_0",
+        "display_en": "412.6",
         "label_en": "Height to tip",
-        "value_en": "412.6 m"
+        "sub_en": "",
+        "unit_en": "m"
       },
       {
-        "category_en": "Height",
-        "label_en": "Occupied height",
-        "value_en": "371.4 m"
+        "group_key": "invitation",
+        "stat_key": "invitation_1",
+        "display_en": "2011",
+        "label_en": "Year completed",
+        "sub_en": null,
+        "unit_en": null
       },
       {
-        "category_en": "Height",
-        "label_en": "Top floor height",
-        "value_en": "368 m"
+        "group_key": "invitation",
+        "stat_key": "invitation_2",
+        "display_en": "43",
+        "label_en": "High-speed elevators",
+        "sub_en": null,
+        "unit_en": null
       },
       {
-        "category_en": "Height",
-        "label_en": "Sky Lounge elevation",
-        "value_en": "351 m"
+        "group_key": "towerRising",
+        "stat_key": "towerRising_2",
+        "display_en": "Zero",
+        "label_en": "South facing offices",
+        "sub_en": "",
+        "unit_en": ""
       },
       {
-        "category_en": "Structure",
-        "label_en": "Foundation",
-        "value_en": "289 piles at 1,200 mm diameter"
+        "group_key": "towerRising",
+        "stat_key": "towerRising_3",
+        "display_en": "",
+        "label_en": "",
+        "sub_en": "",
+        "unit_en": ""
       },
       {
-        "category_en": "Structure",
-        "label_en": "Reinforcing steel",
-        "value_en": "38,000 tons"
+        "group_key": "towerOverview",
+        "stat_key": "towerOverview_3",
+        "display_en": "289",
+        "label_en": "Foundation piles",
+        "sub_en": "1,200mm diameter, 22–27m depth",
+        "unit_en": ""
       },
       {
-        "category_en": "Facade",
-        "label_en": "South wall limestone",
-        "value_en": "258,000 m² (world Wide record)"
+        "group_key": "towerOverview",
+        "stat_key": "towerOverview_4",
+        "display_en": "43",
+        "label_en": "High-speed elevators",
+        "sub_en": "Three rise zones, low, mid and high",
+        "unit_en": ""
       },
       {
-        "category_en": "Facade",
-        "label_en": "Curtain wall glass",
-        "value_en": "55,000 m²"
+        "group_key": "towerOverview",
+        "stat_key": "towerOverview_2",
+        "display_en": "258,000",
+        "label_en": "Jura limestone cladding",
+        "sub_en": "The tallest stone clad tower in the world",
+        "unit_en": "m²"
       },
       {
-        "category_en": "Facade",
-        "label_en": "Glass type",
-        "value_en": "Insulated low emissivity coating"
+        "group_key": "towerRising",
+        "stat_key": "towerRising_1",
+        "display_en": "55,000 m2",
+        "label_en": "Low emissivity curtain wall glass",
+        "sub_en": "",
+        "unit_en": ""
       },
       {
-        "category_en": "Facade",
-        "label_en": "Curved glass units",
-        "value_en": "~30% of total glass area"
+        "group_key": "towerOverview",
+        "stat_key": "towerOverview_1",
+        "display_en": "80",
+        "label_en": "Total levels",
+        "sub_en": "",
+        "unit_en": ""
       },
       {
-        "category_en": "Engineering Team",
-        "label_en": "Construction",
-        "value_en": "2006 – 2011"
+        "group_key": "towerDesign",
+        "stat_key": "towerDesign_1",
+        "display_en": "",
+        "label_en": "",
+        "sub_en": "",
+        "unit_en": ""
       },
       {
-        "category_en": "Engineering Team",
-        "label_en": "Client Representative",
-        "value_en": "Ajial Real Estate & Entertainment Co."
+        "group_key": "towerOverview",
+        "stat_key": "towerOverview_5",
+        "display_en": "24",
+        "label_en": "Column free lobby height",
+        "sub_en": "",
+        "unit_en": "m"
       },
       {
-        "category_en": "Structure",
-        "label_en": "Structural type",
-        "value_en": "Al Hamra Tower is built on a dual structural system: a reinforced concrete (RC) shear wall core working together with a perimeter moment-resisting frame (MRF). This proven approach for high-rise buildings resists gravity, wind and seismic loads."
+        "group_key": "towerDesign",
+        "stat_key": "towerDesign_2",
+        "display_en": "",
+        "label_en": "",
+        "sub_en": "",
+        "unit_en": ""
       }
     ],
     "feature_cards": [
@@ -1279,8 +1770,8 @@
       },
       {
         "page_key": "home2exp",
-        "field_key": "rows.0.body",
-        "value_en": "A setting for ideas, dialogue and collaboration, with fully equipped meeting rooms, training spaces and conference halls serving the Tower’s business community."
+        "field_key": "rows.1.heading",
+        "value_en": "Sky Lobby, Floor 55"
       },
       {
         "page_key": "home2beyond",
@@ -1343,6 +1834,11 @@
         "value_en": "Set within the capital’s commercial heart, Al Hamra brings business closer to Kuwait’s leading banks and government institutions."
       },
       {
+        "page_key": "home2exp",
+        "field_key": "rows.0.body",
+        "value_en": "A setting for ideas, dialogue and collaboration, with fully equipped meeting rooms, training spaces and conference halls serving the Tower’s business community."
+      },
+      {
         "page_key": "home2feature",
         "field_key": "rows.2.body",
         "value_en": ""
@@ -1376,11 +1872,6 @@
         "page_key": "home2exp",
         "field_key": "rows.0.heading",
         "value_en": "Business Centre, Floor 36"
-      },
-      {
-        "page_key": "home2exp",
-        "field_key": "rows.1.heading",
-        "value_en": "Sky Lobby, Floor 55"
       },
       {
         "page_key": "home2exp",
@@ -1933,11 +2424,6 @@
         "value_en": "The tower stands on Jaber Al Mubarak Street, with direct access to Kuwait City's main highway network. Government ministries, the banking district and the city's residential areas are all a short drive away, and Kuwait International Airport is about fifteen minutes out"
       },
       {
-        "page_key": "home2exp",
-        "field_key": "rows.2.body",
-        "value_en": "Attentive service from arrival to departure. Request your car via QR code from the comfort of your office, ready for your onward journey."
-      },
-      {
         "page_key": "home2configs",
         "field_key": "configs.2.points.2",
         "value_en": "Dedicated parking levels"
@@ -1978,587 +2464,14 @@
         "value_en": "A private reception at the lift lobby creates a personalised welcome for businesses occupying an entire floor."
       },
       {
+        "page_key": "home2exp",
+        "field_key": "rows.2.body",
+        "value_en": "Attentive service from arrival to departure. Request your car via QR code from the comfort of your office, ready for your onward journey."
+      },
+      {
         "page_key": "home2access",
         "field_key": "rows.1.body",
         "value_en": "Ten entrances and direct connections to the main roads make arrival seamless. More than 2,000 parking spaces, lift access to every floor and a direct link to the Shopping Center bring convenience to the working day, supported by secure, controlled access."
-      }
-    ],
-    "stat_counters": [
-      {
-        "group_key": "workplace",
-        "stat_key": "workplace_0",
-        "display_en": "50+",
-        "label_en": "Leading Companies",
-        "sub_en": "",
-        "unit_en": ""
-      },
-      {
-        "group_key": "invitation",
-        "stat_key": "invitation_0",
-        "display_en": "80",
-        "label_en": "Floors occupied",
-        "sub_en": "",
-        "unit_en": "+"
-      },
-      {
-        "group_key": "workplace",
-        "stat_key": "workplace_1",
-        "display_en": "95%",
-        "label_en": "Occupancy Rate",
-        "sub_en": "",
-        "unit_en": ""
-      },
-      {
-        "group_key": "workplace",
-        "stat_key": "workplace_2",
-        "display_en": "24/7",
-        "label_en": "Building Operations",
-        "sub_en": "",
-        "unit_en": ""
-      },
-      {
-        "group_key": "home",
-        "stat_key": "floors",
-        "display_en": "80",
-        "label_en": "80 floors",
-        "sub_en": "A business destination of refined offices and retail",
-        "unit_en": "Floors"
-      },
-      {
-        "group_key": "home",
-        "stat_key": "limestone",
-        "display_en": "258,000",
-        "label_en": "Jura Limestone",
-        "sub_en": "Largest stone-clad façade ever built",
-        "unit_en": " m²"
-      },
-      {
-        "group_key": "home",
-        "stat_key": "skyLounge",
-        "display_en": "351",
-        "label_en": "Sky Lounge Elevation",
-        "sub_en": "Highest dining and event floor in Kuwait",
-        "unit_en": " m"
-      },
-      {
-        "group_key": "home",
-        "stat_key": "year",
-        "display_en": "2011",
-        "label_en": "Year Completed",
-        "sub_en": "Engineered by SOM San Francisco",
-        "unit_en": null
-      },
-      {
-        "group_key": "towerDesign",
-        "stat_key": "towerDesign_0",
-        "display_en": "",
-        "label_en": "",
-        "sub_en": "",
-        "unit_en": ""
-      },
-      {
-        "group_key": "towerRising",
-        "stat_key": "towerRising_0",
-        "display_en": "258,000 m2",
-        "label_en": "World record limestone cladding",
-        "sub_en": "",
-        "unit_en": ""
-      },
-      {
-        "group_key": "home",
-        "stat_key": "height",
-        "display_en": "413",
-        "label_en": "412 meters rising",
-        "sub_en": "Kuwait's tallest monument — reshaping the city skyline",
-        "unit_en": " meter"
-      },
-      {
-        "group_key": "towerOverview",
-        "stat_key": "towerOverview_0",
-        "display_en": "412.6",
-        "label_en": "Height to tip",
-        "sub_en": "",
-        "unit_en": "m"
-      },
-      {
-        "group_key": "invitation",
-        "stat_key": "invitation_1",
-        "display_en": "2011",
-        "label_en": "Year completed",
-        "sub_en": null,
-        "unit_en": null
-      },
-      {
-        "group_key": "invitation",
-        "stat_key": "invitation_2",
-        "display_en": "43",
-        "label_en": "High-speed elevators",
-        "sub_en": null,
-        "unit_en": null
-      },
-      {
-        "group_key": "towerRising",
-        "stat_key": "towerRising_2",
-        "display_en": "Zero",
-        "label_en": "South facing offices",
-        "sub_en": "",
-        "unit_en": ""
-      },
-      {
-        "group_key": "towerRising",
-        "stat_key": "towerRising_3",
-        "display_en": "",
-        "label_en": "",
-        "sub_en": "",
-        "unit_en": ""
-      },
-      {
-        "group_key": "towerOverview",
-        "stat_key": "towerOverview_3",
-        "display_en": "289",
-        "label_en": "Foundation piles",
-        "sub_en": "1,200mm diameter, 22–27m depth",
-        "unit_en": ""
-      },
-      {
-        "group_key": "towerOverview",
-        "stat_key": "towerOverview_4",
-        "display_en": "43",
-        "label_en": "High-speed elevators",
-        "sub_en": "Three rise zones, low, mid and high",
-        "unit_en": ""
-      },
-      {
-        "group_key": "towerOverview",
-        "stat_key": "towerOverview_2",
-        "display_en": "258,000",
-        "label_en": "Jura limestone cladding",
-        "sub_en": "The tallest stone clad tower in the world",
-        "unit_en": "m²"
-      },
-      {
-        "group_key": "towerRising",
-        "stat_key": "towerRising_1",
-        "display_en": "55,000 m2",
-        "label_en": "Low emissivity curtain wall glass",
-        "sub_en": "",
-        "unit_en": ""
-      },
-      {
-        "group_key": "towerOverview",
-        "stat_key": "towerOverview_1",
-        "display_en": "80",
-        "label_en": "Total levels",
-        "sub_en": "",
-        "unit_en": ""
-      },
-      {
-        "group_key": "towerDesign",
-        "stat_key": "towerDesign_1",
-        "display_en": "",
-        "label_en": "",
-        "sub_en": "",
-        "unit_en": ""
-      },
-      {
-        "group_key": "towerOverview",
-        "stat_key": "towerOverview_5",
-        "display_en": "24",
-        "label_en": "Column free lobby height",
-        "sub_en": "",
-        "unit_en": "m"
-      },
-      {
-        "group_key": "towerDesign",
-        "stat_key": "towerDesign_2",
-        "display_en": "",
-        "label_en": "",
-        "sub_en": "",
-        "unit_en": ""
-      }
-    ],
-    "timeline_entries": [
-      {
-        "collection": "towerRising.eras",
-        "year": "٢٠٠٨",
-        "title_en": "The Lobby Rises",
-        "body_en": "The lamella is built, a web of 24 metre curved elements arching outward from the core, cast in fiberglass formwork fabricated directly from 3D parametric models. It opens a column free lobby of 900 square metres. Engineers run non linear buckling analyses on every member before it carries load"
-      },
-      {
-        "collection": "towerRising.eras",
-        "year": "٢٠٠٤",
-        "title_en": "The Site is Set",
-        "body_en": "A mixed use complex with a 200 metre tower is designed by Al Jazera Consultants. Excavation begins and 289 cast in place bored piles are sunk 22 to 27 metres into Kuwait's silty sand. Once the pour starts, the foundation work cannot stop"
-      },
-      {
-        "collection": "towerRising.eras",
-        "year": "٢٠٠٥",
-        "title_en": "The Height Doubles",
-        "body_en": "Kuwait City Municipality raises the maximum allowable building height to 400 metres. The client group engages Skidmore, Owings and Merrill to design a landmark. SOM begins concept design with the contractor already working below"
-      },
-      {
-        "collection": "towerRising.eras",
-        "year": "٢٠٠٦",
-        "title_en": "The Form Emerges",
-        "body_en": "SOM subtracts a spiralling quadrant from a prismatic volume and rotates it at every level above. Two hyperbolic paraboloid walls appear, the flared ribbons. The geometry turns the building transparent toward the Gulf and solid toward the desert. Construction begins"
-      },
-      {
-        "collection": "towerRising.eras",
-        "year": "٢٠١١",
-        "title_en": "Kuwait's Skyline Changes",
-        "body_en": "Al Hamra Tower tops out at 412.6 metres, among the ten tallest buildings in the world at completion. 258,000 square metres of Jura limestone stand finished in Sharq. Kuwait City has a new landmark"
-      }
-    ],
-    "section_fields": [
-      {
-        "section_key": "nav",
-        "field_key": "sub.servicesFull",
-        "value_en": "Services & Facilities"
-      },
-      {
-        "section_key": "hero",
-        "field_key": "title",
-        "value_en": ""
-      },
-      {
-        "section_key": "nav",
-        "field_key": "cta",
-        "value_en": "Leasing Inquiry"
-      },
-      {
-        "section_key": "founderQuote",
-        "field_key": "kicker",
-        "value_en": "The Architectural Gesture"
-      },
-      {
-        "section_key": "founderQuote",
-        "field_key": "attribution",
-        "value_en": "Al Hamra Real Estate Company"
-      },
-      {
-        "section_key": "founderQuote",
-        "field_key": "role",
-        "value_en": "Development Team"
-      },
-      {
-        "section_key": "credentials",
-        "field_key": "architect",
-        "value_en": "Architect of Record"
-      },
-      {
-        "section_key": "founderQuote",
-        "field_key": "quote",
-        "value_en": "We wanted to deliver an achievement that embodies our capabilities in Kuwait — not only in reaching a soaring height, but in distinction through architectural and engineering innovation."
-      },
-      {
-        "section_key": "contactStrip",
-        "field_key": "phoneValue",
-        "value_en": "+965 1829000"
-      },
-      {
-        "section_key": "contactStrip",
-        "field_key": "kicker",
-        "value_en": "Enquire"
-      },
-      {
-        "section_key": "language",
-        "field_key": "ar",
-        "value_en": "العربية"
-      },
-      {
-        "section_key": "language",
-        "field_key": "en",
-        "value_en": "English"
-      },
-      {
-        "section_key": "hero",
-        "field_key": "description",
-        "value_en": "The address that defines Kuwait's most distinguished institutions, sovereign tenants, and global luxury brandss"
-      },
-      {
-        "section_key": "contactStrip",
-        "field_key": "phone",
-        "value_en": "Phone"
-      },
-      {
-        "section_key": "gulf",
-        "field_key": "topLabel",
-        "value_en": "Arabian Gulf · Sharq District · Kuwait City"
-      },
-      {
-        "section_key": "gulf",
-        "field_key": "coordLat",
-        "value_en": "29°22'N"
-      },
-      {
-        "section_key": "gulf",
-        "field_key": "coordLng",
-        "value_en": "47°58'E"
-      },
-      {
-        "section_key": "gulf",
-        "field_key": "coordLabel",
-        "value_en": "The exact location of ambition"
-      },
-      {
-        "section_key": "gulf",
-        "field_key": "factLabel",
-        "value_en": "Gulf to tower"
-      },
-      {
-        "section_key": "contactStrip",
-        "field_key": "email",
-        "value_en": "Email"
-      },
-      {
-        "section_key": "contactStrip",
-        "field_key": "hours",
-        "value_en": "Hours"
-      },
-      {
-        "section_key": "contactStrip",
-        "field_key": "address",
-        "value_en": "Address"
-      },
-      {
-        "section_key": "contactStrip",
-        "field_key": "emailValue",
-        "value_en": "leasing@alhamra.com.kw"
-      },
-      {
-        "section_key": "gulf",
-        "field_key": "factQuote",
-        "value_en": "\"Visible from every shore of the city. The landmark that orients you.\""
-      },
-      {
-        "section_key": "stats",
-        "field_key": "kicker",
-        "value_en": "By the Numbers"
-      },
-      {
-        "section_key": "experience",
-        "field_key": "cards.tower.title",
-        "value_en": "The Tower"
-      },
-      {
-        "section_key": "experience",
-        "field_key": "cards.tower.cta",
-        "value_en": "Discover the Tower"
-      },
-      {
-        "section_key": "experience",
-        "field_key": "cards.architecture.cta",
-        "value_en": "Discover the Workplace"
-      },
-      {
-        "section_key": "experience",
-        "field_key": "cards.leasing.title",
-        "value_en": "Leasing"
-      },
-      {
-        "section_key": "experience",
-        "field_key": "cards.business.desc",
-        "value_en": "Concierge service around the clock. Building systems that hold operations steady, without interruption"
-      },
-      {
-        "section_key": "experience",
-        "field_key": "cards.tower.desc",
-        "value_en": "Designed by Skidmore, Owings & Merrill, its sculpted form brings together architectural artistry, structural precision and a considered response to Kuwait’s climate."
-      },
-      {
-        "section_key": "floorplan",
-        "field_key": "ground.desc",
-        "value_en": "Corner positions with panoramic Gulf views, a private reception and executive amenities. Available shell and core or fully finished"
-      },
-      {
-        "section_key": "experience",
-        "field_key": "cards.tower.kicker",
-        "value_en": ""
-      },
-      {
-        "section_key": "experience",
-        "field_key": "cards.architecture.kicker",
-        "value_en": ""
-      },
-      {
-        "section_key": "experience",
-        "field_key": "cards.business.kicker",
-        "value_en": ""
-      },
-      {
-        "section_key": "experience",
-        "field_key": "cards.leasing.kicker",
-        "value_en": ""
-      },
-      {
-        "section_key": "experience",
-        "field_key": "cards.architecture.desc",
-        "value_en": "Expansive floor plates, engineered vertical movement and a digital backbone built for institutions"
-      },
-      {
-        "section_key": "experience",
-        "field_key": "cards.leasing.desc",
-        "value_en": "A limited number of office suites remain. Private viewings arranged by appointment"
-      },
-      {
-        "section_key": "floorplan",
-        "field_key": "mezzanine.desc",
-        "value_en": "An entire floor plate with its own elevator lobby and dedicated reception, 360 degree views and full branding integration at the lift doors"
-      },
-      {
-        "section_key": "experience",
-        "field_key": "cards.architecture.title",
-        "value_en": "The Corporate Environment"
-      },
-      {
-        "section_key": "floorplan",
-        "field_key": "basement1.desc",
-        "value_en": "Contiguous floors linked by internal staircases, with a dedicated reception, dedicated parking levels and building signage rights available"
-      },
-      {
-        "section_key": "experience",
-        "field_key": "kicker",
-        "value_en": "Enter the world of Al Hamra"
-      },
-      {
-        "section_key": "floorplan",
-        "field_key": "ground.label",
-        "value_en": ""
-      },
-      {
-        "section_key": "experience",
-        "field_key": "title",
-        "value_en": "One Address. Many Dimensions."
-      },
-      {
-        "section_key": "floorplan",
-        "field_key": "ground.tags",
-        "value_en": "250 to 500 m2"
-      },
-      {
-        "section_key": "floorplan",
-        "field_key": "basement2.label",
-        "value_en": ""
-      },
-      {
-        "section_key": "floorplan",
-        "field_key": "mezzanine.label",
-        "value_en": ""
-      },
-      {
-        "section_key": "floorplan",
-        "field_key": "basement1.label",
-        "value_en": ""
-      },
-      {
-        "section_key": "experience",
-        "field_key": "cards.business.cta",
-        "value_en": "Enjoy the Services"
-      },
-      {
-        "section_key": "floorplan",
-        "field_key": "mezzanine.tags",
-        "value_en": "1,200 to 1,750 m2"
-      },
-      {
-        "section_key": "floorplan",
-        "field_key": "basement1.tags",
-        "value_en": "3,000+ m2, across contiguous floors"
-      },
-      {
-        "section_key": "experience",
-        "field_key": "cards.business.title",
-        "value_en": "An Exceptional Experience"
-      },
-      {
-        "section_key": "experience",
-        "field_key": "cards.leasing.cta",
-        "value_en": "View the Spaces"
-      },
-      {
-        "section_key": "experience",
-        "field_key": "subtitle",
-        "value_en": "Remarkable architecture, a thriving business community and attentive service come together in one landmark destination."
-      },
-      {
-        "section_key": "floorplan",
-        "field_key": "basement2.desc",
-        "value_en": "Second basement level — extensive parking, loading bays, and service infrastructure for the complex."
-      },
-      {
-        "section_key": "floorplan",
-        "field_key": "basement2.tags",
-        "value_en": "Parking · Services · Logistics"
-      },
-      {
-        "section_key": "floorplan",
-        "field_key": "legend.0",
-        "value_en": "Occupied — Retail"
-      },
-      {
-        "section_key": "floorplan",
-        "field_key": "legend.2",
-        "value_en": "Vacant / Available"
-      },
-      {
-        "section_key": "floorplan",
-        "field_key": "footer",
-        "value_en": "Al Hamra Business Tower · Kuwait City"
-      },
-      {
-        "section_key": "floorplan",
-        "field_key": "basement1.level",
-        "value_en": "Corporate Headquarters"
-      },
-      {
-        "section_key": "floorConfigs",
-        "field_key": "items.c2.size",
-        "value_en": "1,200–1,750 m²"
-      },
-      {
-        "section_key": "floorplan",
-        "field_key": "legend.1",
-        "value_en": "services"
-      },
-      {
-        "section_key": "floorplan",
-        "field_key": "legendTitle",
-        "value_en": ""
-      },
-      {
-        "section_key": "floorplan",
-        "field_key": "mezzanine.level",
-        "value_en": "Full Floor"
-      },
-      {
-        "section_key": "closingBand",
-        "field_key": "headline",
-        "value_en": "Secure Your Position in Al Hamra"
-      },
-      {
-        "section_key": "closingBand",
-        "field_key": "ctaPrimary",
-        "value_en": "Submit Inquiry"
-      },
-      {
-        "section_key": "floorplan",
-        "field_key": "basement2.level",
-        "value_en": "Car Park"
-      },
-      {
-        "section_key": "floorplan",
-        "field_key": "ground.level",
-        "value_en": "Executive Suites"
-      },
-      {
-        "section_key": "contactStrip",
-        "field_key": "addressValue",
-        "value_en": "Jaber Al-Mubarak Street, Sharq, Kuwait City"
-      },
-      {
-        "section_key": "contactStrip",
-        "field_key": "hoursValue",
-        "value_en": "Sun – Thu · 8:30 AM – 4:00 PM"
       }
     ],
     "awards": [
@@ -2681,6 +2594,93 @@
         "category": "Architecture",
         "body_en": "Overall Winner and Excellence in Tall Buildings at the MIPIM Architectural Review Future Projects Awards in Cannes — a prestigious programme across eight categories honouring outstanding unbuilt and emerging architecture.",
         "sub_en": null
+      }
+    ],
+    "spec_rows": [
+      {
+        "category_en": "Structure",
+        "label_en": "",
+        "value_en": ""
+      },
+      {
+        "category_en": "Structure",
+        "label_en": "Pile depth range",
+        "value_en": "22 to 27 m"
+      },
+      {
+        "category_en": "Structure",
+        "label_en": "Structural steel",
+        "value_en": "6,000 tons"
+      },
+      {
+        "category_en": "Structure",
+        "label_en": "Raft thickness",
+        "value_en": "4.0 m"
+      },
+      {
+        "category_en": "Height",
+        "label_en": "Height to tip",
+        "value_en": "412.6 m"
+      },
+      {
+        "category_en": "Height",
+        "label_en": "Occupied height",
+        "value_en": "371.4 m"
+      },
+      {
+        "category_en": "Height",
+        "label_en": "Top floor height",
+        "value_en": "368 m"
+      },
+      {
+        "category_en": "Height",
+        "label_en": "Sky Lounge elevation",
+        "value_en": "351 m"
+      },
+      {
+        "category_en": "Structure",
+        "label_en": "Foundation",
+        "value_en": "289 piles at 1,200 mm diameter"
+      },
+      {
+        "category_en": "Structure",
+        "label_en": "Reinforcing steel",
+        "value_en": "38,000 tons"
+      },
+      {
+        "category_en": "Facade",
+        "label_en": "South wall limestone",
+        "value_en": "258,000 m² (world Wide record)"
+      },
+      {
+        "category_en": "Facade",
+        "label_en": "Curtain wall glass",
+        "value_en": "55,000 m²"
+      },
+      {
+        "category_en": "Facade",
+        "label_en": "Glass type",
+        "value_en": "Insulated low emissivity coating"
+      },
+      {
+        "category_en": "Facade",
+        "label_en": "Curved glass units",
+        "value_en": "~30% of total glass area"
+      },
+      {
+        "category_en": "Engineering Team",
+        "label_en": "Construction",
+        "value_en": "2006 – 2011"
+      },
+      {
+        "category_en": "Engineering Team",
+        "label_en": "Client Representative",
+        "value_en": "Ajial Real Estate & Entertainment Co."
+      },
+      {
+        "category_en": "Structure",
+        "label_en": "Structural type",
+        "value_en": "Al Hamra Tower is built on a dual structural system: a reinforced concrete (RC) shear wall core working together with a perimeter moment-resisting frame (MRF). This proven approach for high-rise buildings resists gravity, wind and seismic loads."
       }
     ]
   }
