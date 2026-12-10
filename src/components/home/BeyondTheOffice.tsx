@@ -21,7 +21,7 @@ const CONTENT = {
   en: {
     eyebrow: "Beyond the Office",
     heading: "A destination, not just an address.",
-    body: "Al Hamra's luxury shopping centre, dining and hospitality sit directly beneath the tower, connected under one roof. Your working day never has to leave the building.",
+    body: "From a morning coffee to dinner and a film, shopping, dining and everyday conveniences become a natural extension of life at the Tower.",
     cta: "Explore Al Hamra",
   },
   ar: {
